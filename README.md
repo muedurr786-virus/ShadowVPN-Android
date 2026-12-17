@@ -35,7 +35,8 @@ review. ShadowVPN is independent and is not affiliated with Turbo VPN or WireGua
 - Android project: https://github.com/WireGuard/wireguard-android
 - Maven artifact: https://central.sonatype.com/artifact/com.wireguard.android/tunnel
 
-##S hadowVPN-Android/
+##ShadowVPN-Android/
+
 ├── settings.gradle.kts
 ├── build.gradle.kts
 ├── gradle.properties
